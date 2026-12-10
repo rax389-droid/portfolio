@@ -1,0 +1,295 @@
+!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>Azhar | اظهر (@aks_e_azhar) — Videographer &amp; Reel Creator, Kolkata</title>
+<meta name="claude:search" content="Portfolio website of Azhar, a Kolkata videographer and vertical reel creator. Browse ten YouTube Shorts of breaking cyphers, festivals, skate and footwear reels, filter by category and watch them in a player popup. Dark theme with crimson accents; similar to a creator showreel page." />
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif'],display:['Space Grotesk','Inter','sans-serif']},colors:{obsidian:'#09090b',surface:'#111216',surfaceHover:'#181a20'}}}};
+</script>
+<style>
+:root{color-scheme:dark;--bg:#09090b;--fg:#f4f4f5;--red:#ef4444;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+.grain{background:radial-gradient(60% 50% at 50% -5%,rgba(239,68,68,.28),transparent 70%),radial-gradient(40% 30% at 90% 20%,rgba(220,38,38,.12),transparent 70%)}
+.grad-text{background:linear-gradient(90deg,#fca5a5,#ef4444 45%,#b91c1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+#progress{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:0;background:linear-gradient(90deg,#ef4444,#fb7185);z-index:50}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.reel-card{transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .35s}
+.reel-card:hover,.reel-card:focus-visible{transform:translateY(-8px);border-color:rgba(239,68,68,.7);box-shadow:0 24px 44px -16px #000,0 0 30px -6px rgba(239,68,68,.35);outline:none}
+.thumb{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.reel-card:hover .thumb{transform:scale(1.07)}
+.play{transition:transform .3s,background .3s}
+.reel-card:hover .play{transform:scale(1.15);background:#ef4444;color:#fff}
+.bignum{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:7rem;line-height:1;color:rgba(255,255,255,.08)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.marquee{display:flex;width:max-content;animation:marquee 28s linear infinite}
+@keyframes pop{from{opacity:0;transform:scale(.95) translateY(12px)}to{opacity:1;transform:none}}
+.modal-panel{animation:pop .25s cubic-bezier(.22,1,.36,1)}
+.chip-active{background:#dc2626;color:#fff;border-color:#ef4444;box-shadow:0 6px 18px -6px rgba(239,68,68,.6)}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}.marquee{animation:none}.modal-panel{animation:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-red-500/30">
+<div id="progress"></div>
+<div class="grain fixed inset-x-0 top-0 h-[520px] pointer-events-none z-0"></div>
+
+<header class="sticky z-30 border-b border-white/10 bg-obsidian/80 backdrop-blur-md" style="top:env(safe-area-inset-top,0px)">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+    <a href="#top" class="flex items-center gap-3 group min-w-0">
+      <span class="w-9 h-9 rounded-xl bg-red-500/15 border border-red-500/40 flex items-center justify-center text-red-400 text-sm group-hover:bg-red-600 group-hover:text-white transition shrink-0">▶</span>
+      <span class="truncate">
+        <span class="font-display font-bold text-white text-sm sm:text-base block leading-none truncate">Azhar | اظهر</span>
+        <span class="text-[11px] text-red-400 block mt-0.5 truncate">@aks_e_azhar • Kolkata</span>
+      </span>
+    </a>
+    <nav class="flex items-center gap-2 sm:gap-5 shrink-0" aria-label="Primary">
+      <a href="#shorts" class="hidden sm:inline text-sm text-zinc-300 hover:text-red-400 transition px-2">Work</a>
+      <a href="#about" class="hidden md:inline text-sm text-zinc-300 hover:text-red-400 transition px-2">About</a>
+      <a href="https://www.instagram.com/aks_e_azhar/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline text-sm text-zinc-300 hover:text-red-400 transition px-2">Instagram ↗</a>
+      <a href="#contact" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-xs sm:text-sm transition shadow-lg shadow-red-600/30">Collaborate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="relative z-10 flex-1">
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10 sm:pt-20 sm:pb-14">
+    <div class="max-w-4xl reveal">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/30 text-red-300 text-xs font-medium mb-5">
+        <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>Chasing frames &amp; frequencies • Kolkata, India
+      </div>
+      <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05]">
+        <span class="text-white">Azhar | اظهر</span><br />
+        <span class="grad-text text-3xl sm:text-5xl lg:text-6xl">@aks_e_azhar</span>
+      </h1>
+      <p class="mt-4 text-base sm:text-xl font-medium text-red-400 tracking-wide">Videographer • Vertical Reel Creator • Breaking &amp; Street Culture</p>
+      <p class="mt-4 text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl">Vertical 9:16 cuts rooted in Kolkata’s street energy: breaking cyphers, live festivals, skate &amp; footwear sessions and heavy-bass visuals, built to hit fast on mobile and big screens alike.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <button type="button" id="open-featured-btn" class="px-5 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-sm transition shadow-lg shadow-red-600/30 cursor-pointer">▶ Play first short</button>
+        <a href="https://www.instagram.com/aks_e_azhar/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-surface hover:bg-surfaceHover text-white border border-white/15 hover:border-red-500/50 text-sm transition">Instagram ↗</a>
+        <a href="#contact" class="px-5 py-3 rounded-xl text-zinc-200 border border-white/10 hover:bg-surface text-sm transition">Book &amp; collabs</a>
+      </div>
+      <div class="mt-9 grid grid-cols-3 gap-3 max-w-xl">
+        <div class="rounded-2xl bg-surface/90 border border-white/10 px-4 py-3.5"><span class="font-display text-2xl font-bold text-red-400 block" data-count="10">0</span><span class="text-xs text-zinc-400">Shorts</span></div>
+        <div class="rounded-2xl bg-surface/90 border border-white/10 px-4 py-3.5"><span class="font-display text-2xl font-bold text-white block" data-count="4">0</span><span class="text-xs text-zinc-400">Categories</span></div>
+        <div class="rounded-2xl bg-surface/90 border border-white/10 px-4 py-3.5"><span class="font-display text-2xl font-bold text-white block">9:16</span><span class="text-xs text-zinc-400">Vertical</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="border-y border-white/10 bg-surface/60 overflow-hidden py-3 mb-14" aria-hidden="true">
+    <div class="marquee font-display text-sm tracking-[.3em] uppercase text-zinc-500 whitespace-nowrap">
+      <span class="px-6">Breaking • Cyphers • Festivals • Skate • Footwear • Bass • Kolkata •</span>
+      <span class="px-6">Breaking • Cyphers • Festivals • Skate • Footwear • Bass • Kolkata •</span>
+      <span class="px-6">Breaking • Cyphers • Festivals • Skate • Footwear • Bass • Kolkata •</span>
+      <span class="px-6">Breaking • Cyphers • Festivals • Skate • Footwear • Bass • Kolkata •</span>
+    </div>
+  </div>
+
+  <section id="shorts" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 pb-6 border-b border-white/10 reveal">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-red-400">Selected reels &amp; shorts</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">Vertical showcase</h2>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-1">Tap any card to open the player. Every player has a direct YouTube button too.</p>
+      </div>
+      <div id="filters" role="tablist" aria-label="Filter shorts by category" class="flex flex-wrap gap-2"></div>
+    </div>
+    <div id="shorts-grid" class="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6"></div>
+  </section>
+
+  <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 reveal">
+    <div class="rounded-3xl bg-surface border border-white/10 p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5">
+        <span class="text-xs font-semibold uppercase tracking-widest text-red-400">About</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1.5 leading-tight">Street rhythm, night lighting &amp; real motion out of Kolkata.</h2>
+        <p class="mt-3 text-sm text-zinc-400 leading-relaxed">From graffiti walls and late-night dance floors to festival stages and skate spots, every short is cut to hold attention in the first seconds while keeping authentic texture.</p>
+      </div>
+      <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-obsidian/85 border border-white/10 p-5 hover:border-red-500/40 transition"><h3 class="font-display font-bold text-white">Breaking &amp; street cyphers</h3><p class="text-xs sm:text-sm text-zinc-400 mt-1.5">Footwork, freezes, crowd reactions and street backdrops in crisp vertical framing.</p></div>
+        <div class="rounded-2xl bg-obsidian/85 border border-white/10 p-5 hover:border-red-500/40 transition"><h3 class="font-display font-bold text-white">Live music &amp; festivals</h3><p class="text-xs sm:text-sm text-zinc-400 mt-1.5">Stage beams, smoke haze, bass-heavy atmosphere and crowd energy.</p></div>
+        <div class="rounded-2xl bg-obsidian/85 border border-white/10 p-5 hover:border-red-500/40 transition"><h3 class="font-display font-bold text-white">Skate &amp; footwear cuts</h3><p class="text-xs sm:text-sm text-zinc-400 mt-1.5">Product and skate reels for footwear labels, streetwear drops and creators.</p></div>
+        <div class="rounded-2xl bg-obsidian/85 border border-white/10 p-5 hover:border-red-500/40 transition"><h3 class="font-display font-bold text-white">Moody, bass-driven edits</h3><p class="text-xs sm:text-sm text-zinc-400 mt-1.5">Tight vertical pacing pairing low-end sound with high-contrast visuals.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 reveal">
+    <div class="rounded-3xl bg-gradient-to-br from-surface via-surface to-red-950/40 border border-red-500/30 p-6 sm:p-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold uppercase tracking-widest text-red-400">Contact &amp; collaboration</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">Available for shoots, reels, events &amp; brand collabs.</h2>
+        <p class="text-sm sm:text-base text-zinc-300 mt-3 leading-relaxed">Reach out on Instagram <a href="https://www.instagram.com/aks_e_azhar/" target="_blank" rel="noopener noreferrer" class="text-red-400 underline hover:text-red-300">@aks_e_azhar</a> or by email for Kolkata shoots, dance and event coverage, footwear and skate reels, and creative collaborations.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <a href="https://www.instagram.com/aks_e_azhar/" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-sm transition shadow-lg shadow-red-600/30">DM on Instagram ↗</a>
+        <a href="mailto:Rax389@gmail.com?subject=Collaboration%20%2F%20Shoot%20with%20Azhar%20(%40aks_e_azhar)" class="px-5 py-3.5 rounded-xl bg-obsidian hover:bg-surfaceHover text-zinc-200 border border-white/15 hover:border-red-500/50 text-sm transition">Email for collabs</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="relative z-10 border-t border-white/10 py-7 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-400">
+    <div><span class="font-display font-bold text-white">Azhar | اظهر</span> • @aks_e_azhar • Kolkata</div>
+    <div class="flex items-center gap-5">
+      <a href="https://www.instagram.com/aks_e_azhar/" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition">Instagram</a>
+      <a href="mailto:Rax389@gmail.com" class="hover:text-red-400 transition">Email</a>
+      <span>© <span id="year"></span></span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" id="to-top" aria-label="Back to top" class="fixed right-4 z-30 w-11 h-11 rounded-full bg-red-600 text-white shadow-lg shadow-red-600/40 opacity-0 pointer-events-none transition cursor-pointer" style="bottom:calc(env(safe-area-inset-bottom,0px) + 16px)">↑</button>
+
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/90 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="modal-panel w-full max-w-4xl rounded-3xl bg-surface border border-white/15 shadow-2xl overflow-hidden max-h-[94vh] flex flex-col">
+    <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-3.5 border-b border-white/10 bg-obsidian/90">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span id="m-num" class="px-2 py-0.5 rounded-md text-xs font-bold bg-red-600 text-white shrink-0"></span>
+        <span id="m-cat" class="hidden sm:inline px-2.5 py-0.5 rounded-md text-xs font-semibold bg-red-500/15 text-red-300 border border-red-500/30 shrink-0"></span>
+        <h3 id="m-title" class="font-display font-bold text-white text-sm sm:text-lg truncate"></h3>
+      </div>
+      <button type="button" id="m-close" aria-label="Close" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-zinc-300 hover:text-white transition shrink-0 cursor-pointer">✕</button>
+    </div>
+    <div class="p-4 sm:p-6 overflow-y-auto flex flex-col md:flex-row gap-6 items-center md:items-start">
+      <div class="w-full max-w-[300px] sm:max-w-[330px] mx-auto shrink-0 flex flex-col gap-3">
+        <div class="relative aspect-[9/16] w-full rounded-2xl overflow-hidden bg-black border border-white/15 shadow-xl">
+          <iframe id="m-frame" src="" class="absolute inset-0 w-full h-full border-0" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen title="YouTube Short player"></iframe>
+        </div>
+        <a id="m-yt" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-red-600 hover:bg-red-500 text-white font-semibold text-sm text-center transition shadow-lg shadow-red-600/30">Open Short on YouTube ↗</a>
+      </div>
+      <div class="flex-1 w-full space-y-5">
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-3 py-1 rounded-lg bg-obsidian border border-white/10 text-red-300 font-semibold">9:16 Vertical</span>
+          <span id="m-dur" class="px-3 py-1 rounded-lg bg-obsidian border border-white/10 text-zinc-200 font-semibold tabular-nums"></span>
+          <span id="m-sub" class="px-3 py-1 rounded-lg bg-obsidian border border-white/10 text-zinc-400"></span>
+        </div>
+        <div>
+          <h4 class="text-xs uppercase tracking-wider text-zinc-400 font-semibold mb-1.5">About this short</h4>
+          <p id="m-desc" class="text-sm text-zinc-200 leading-relaxed"></p>
+        </div>
+        <div class="p-4 rounded-2xl bg-obsidian/90 border border-white/10 text-xs text-zinc-300 leading-relaxed">Player not loading or showing an embed error? Use the <strong class="text-white">Open Short on YouTube</strong> button below the frame.</div>
+        <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+          <button type="button" id="m-prev" class="px-4 py-2 rounded-xl bg-obsidian hover:bg-surfaceHover text-zinc-200 border border-white/10 text-sm transition cursor-pointer">← Previous</button>
+          <span id="m-pos" class="text-xs text-zinc-500 tabular-nums"></span>
+          <button type="button" id="m-next" class="px-4 py-2 rounded-xl bg-obsidian hover:bg-surfaceHover text-zinc-200 border border-white/10 text-sm transition cursor-pointer">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+const S=[
+['g6AnPD9QpVc','CHUPPS','Skate & Footwear Reel','0:41','Brand / Skate','Skate and footwear reel featuring CHUPPS with energetic angles, street texture and smooth 9:16 pacing.'],
+['7TkTBhhaaW4','Chupps Slides Edit','Skate & Footwear Cut','0:14','Brand / Skate','Fast 14-second edit showcasing Chupps slides with tight rhythm and street vibe.'],
+['XKhOudmSQuU','Graffiti & Cypher Energy','Street Art & Breaking','0:20','Dance / Street','Breaking and street-art short pairing painted graffiti walls with live cypher movement.'],
+['3HZaw78Oyug','Night Floor & Club Flow','Dance & Event Cut','0:15','Dance / Street','Late-night floor flow and club atmosphere cut into a punchy 15-second vertical reel.'],
+['N9kqRfW6wMM','High-Energy Floor Session','Club & Cypher Clip','0:12','Dance / Street','Snappy 12-second club and cypher clip with sharp movement, floor energy and crowd hype.'],
+['FUfJm73J-Yk','Coming Soon / Cypher & Crowd Cut','Event & Motion Edit','0:31','Dance / Street','Teaser and motion edit combining cypher energy, crowd reactions and building momentum.'],
+['4xPzsRs9Y44','Mandala Music Festival Lights & Crowd','Festival & Live Energy','0:23','Event / Festival','Mandala Music Festival highlights: stage lights, crowd energy and festival atmosphere.'],
+['0F3F_f7FtyI','Mandala Stage & Smoke Highlights','Festival & Stage Cut','0:24','Event / Festival','Festival cut spotlighting Mandala stage visuals, smoke haze and live performance energy.'],
+['B2PfyUB9gmQ','Feel The Bass & Floor Vibration','Sound, Lights & Dance','0:24','Cinematic','Atmospheric cinematic short driven by heavy bass, dramatic lighting and expressive motion.'],
+['h6Ess6VXjps','Street Groove & Cypher Moves','Dance & Floor Session','0:17','Dance / Street','Street groove and cypher moves shot with clean vertical framing and natural flow.']
+].map((a,i)=>({num:String(i+1).padStart(2,'0'),id:a[0],title:a[1],sub:a[2],dur:a[3],cat:a[4],desc:a[5]}));
+const CATS=['All','Dance / Street','Event / Festival','Brand / Skate','Cinematic'];
+const HUE={'Dance / Street':'#7f1d1d','Event / Festival':'#78350f','Brand / Skate':'#581c87','Cinematic':'#134e4a'};
+const $=id=>document.getElementById(id);
+const grid=$('shorts-grid'),filters=$('filters'),modal=$('modal'),frame=$('m-frame');
+let cur=0,active='All';
+const esc=v=>String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+$('year').textContent=new Date().getFullYear();
+
+function renderFilters(){
+  filters.innerHTML='';
+  CATS.forEach(c=>{
+    const n=c==='All'?S.length:S.filter(s=>s.cat===c).length;
+    const b=document.createElement('button');
+    b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',c===active);
+    b.className='px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition cursor-pointer '+(c===active?'chip-active':'bg-surface text-zinc-300 hover:text-white hover:bg-surfaceHover border-white/10');
+    b.innerHTML=esc(c)+' <span class="opacity-60 ml-1">'+n+'</span>';
+    b.onclick=()=>{active=c;renderFilters();renderGrid()};
+    filters.appendChild(b);
+  });
+}
+function renderGrid(){
+  grid.innerHTML='';
+  S.forEach((s,i)=>{
+    if(active!=='All'&&s.cat!==active)return;
+    const c=document.createElement('article');
+    c.className='reel-card reveal group rounded-2xl bg-surface border border-white/10 overflow-hidden cursor-pointer';
+    c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-label','Play '+s.title);
+    c.innerHTML=`<div class="relative aspect-[9/16] w-full overflow-hidden" style="background:linear-gradient(160deg,${HUE[s.cat]},#09090b 80%)">
+      <span class="bignum absolute -bottom-2 -left-1">${s.num}</span>
+      <img src="https://i.ytimg.com/vi/${s.id}/hqdefault.jpg" alt="${esc(s.title)}" loading="lazy" onerror="this.remove()" class="thumb absolute inset-0 w-full h-full object-cover"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black via-black/15 to-black/40"></div>
+      <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2">
+        <span class="px-2 py-0.5 rounded-lg text-xs font-display font-bold bg-red-600 text-white">#${s.num}</span>
+        <span class="px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-semibold bg-black/70 text-red-300 border border-red-500/30 backdrop-blur-sm truncate">${esc(s.cat)}</span>
+      </div>
+      <div class="absolute inset-0 flex items-center justify-center">
+        <span class="play w-14 h-14 rounded-full bg-black/70 border border-red-500/60 text-red-400 flex items-center justify-center backdrop-blur-sm"><svg class="w-6 h-6 ml-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+      </div>
+      <div class="absolute bottom-2.5 left-2.5 right-2.5">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-red-400">${esc(s.sub)}</p>
+        <h3 class="font-display font-bold text-sm sm:text-base text-white leading-snug mt-0.5">${esc(s.title)}</h3>
+        <span class="inline-block mt-1.5 px-2 py-0.5 rounded-md text-[11px] bg-black/70 text-zinc-200 border border-white/15 tabular-nums">${s.dur}</span>
+      </div>
+    </div>`;
+    const go=()=>openM(i);
+    c.onclick=go;
+    c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+    grid.appendChild(c);
+    requestAnimationFrame(()=>setTimeout(()=>c.classList.add('in'),30*(grid.children.length%8)));
+  });
+}
+function openM(i){
+  cur=(i+S.length)%S.length;const s=S[cur];
+  $('m-num').textContent='#'+s.num;$('m-cat').textContent=s.cat;$('m-title').textContent=s.title;
+  $('m-dur').textContent=s.dur;$('m-sub').textContent=s.sub;$('m-desc').textContent=s.desc;
+  $('m-pos').textContent=(cur+1)+' / '+S.length;
+  frame.src='https://www.youtube.com/embed/'+s.id+'?rel=0&modestbranding=1&playsinline=1&autoplay=1';
+  $('m-yt').href='https://www.youtube.com/shorts/'+s.id;
+  modal.classList.remove('hidden');modal.classList.add('flex');document.body.style.overflow='hidden';
+}
+function closeM(){frame.src='';modal.classList.add('hidden');modal.classList.remove('flex');document.body.style.overflow=''}
+$('m-close').onclick=closeM;
+modal.onclick=e=>{if(e.target===modal)closeM()};
+$('m-prev').onclick=()=>openM(cur-1);$('m-next').onclick=()=>openM(cur+1);
+$('open-featured-btn').onclick=()=>openM(0);
+document.addEventListener('keydown',e=>{
+  if(modal.classList.contains('hidden'))return;
+  if(e.key==='Escape')closeM();else if(e.key==='ArrowRight')openM(cur+1);else if(e.key==='ArrowLeft')openM(cur-1);
+});
+let tx=null;
+modal.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+modal.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>80)openM(cur+(d<0?1:-1))});
+
+const bar=$('progress'),toTopBtn=$('to-top');
+addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(h>0?scrollY/h*100:0)+'%';
+  const on=scrollY>600;toTopBtn.style.opacity=on?1:0;toTopBtn.style.pointerEvents=on?'auto':'none';
+},{passive:true});
+toTopBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>{if(!el.classList.contains('reel-card'))io.observe(el)});
+document.querySelectorAll('[data-count]').forEach(el=>{
+  const t=+el.dataset.count;let n=0;
+  const id=setInterval(()=>{n++;el.textContent=n;if(n>=t)clearInterval(id)},80);
+});
+renderFilters();renderGrid();
+</script>
+</body>
+</html>
